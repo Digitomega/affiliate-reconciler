@@ -1,0 +1,17 @@
+Name,Email,Financial Status,Paid at,Fulfillment Status,Currency,Subtotal,Shipping,Taxes,Total,Discount Code,Discount Amount,Created at,Lineitem quantity,Lineitem name,Lineitem price,Cancelled at,Refunded Amount,Id
+#1001,asha@example.com,paid,2026-11-01 10:15:30 +0530,fulfilled,INR,1799.00,99.00,323.82,2221.82,AFF10,199.90,2026-11-01 10:15:30 +0530,1,Cotton Kurta - M,1998.90,,0.00,5871234560001
+#1002,ravi@example.com,paid,2026-11-02 12:01:10 +0530,fulfilled,INR,2499.00,0.00,449.82,2948.82,,0.00,2026-11-02 12:01:10 +0530,1,Linen Shirt - L,2499.00,,0.00,5871234560002
+#1003,neha@example.com,refunded,2026-11-03 09:40:00 +0530,fulfilled,INR,1299.00,99.00,233.82,1631.82,,0.00,2026-11-03 09:40:00 +0530,1,Silk Scarf,1299.00,,1631.82,5871234560003
+#1004,amit@example.com,voided,,unfulfilled,INR,3499.00,0.00,629.82,4128.82,,0.00,2026-11-04 18:22:45 +0530,1,Wool Jacket - S,3499.00,2026-11-05 08:00:00 +0530,0.00,5871234560004
+#1005,priya@example.com,partially_refunded,2026-11-05 11:11:11 +0530,fulfilled,INR,2000.00,0.00,360.00,2360.00,,0.00,2026-11-05 11:11:11 +0530,2,Bamboo Socks (pair),1000.00,,500.00,5871234560005
+#1006,karan@example.com,paid,2026-11-06 14:30:00 +0530,fulfilled,INR,1599.00,99.00,287.82,1985.82,AFF10,159.90,2026-11-06 14:30:00 +0530,1,Denim Shorts - 32,1758.90,,0.00,5871234560006
+#1007,sana@example.com,paid,2026-11-07 16:45:00 +0530,fulfilled,INR,999.00,99.00,179.82,1277.82,,0.00,2026-11-07 16:45:00 +0530,1,Canvas Tote,999.00,,0.00,5871234560007
+#1008,vikram@example.com,paid,2026-11-08 10:05:00 +0530,fulfilled,INR,1899.00,99.00,341.82,2339.82,,0.00,2026-11-08 10:05:00 +0530,1,Chino Pants - 34,1899.00,,0.00,5871234560008
+#1009,lena@example.com,paid,2026-11-09 20:10:00 +0530,fulfilled,INR,2999.00,0.00,539.82,3538.82,,0.00,2026-11-09 20:10:00 +0530,1,Leather Belt,2999.00,,0.00,5871234560009
+#1010,omar@example.com,paid,2026-11-10 13:00:00 +0530,fulfilled,INR,1499.00,99.00,269.82,1867.82,,0.00,2026-11-10 13:00:00 +0530,1,Printed Tee - M,1499.00,,0.00,5871234560010
+#1011,meera@example.com,paid,2026-11-11 09:15:00 +0530,fulfilled,INR,3200.00,0.00,576.00,3776.00,CREATOR5,168.42,2026-11-11 09:15:00 +0530,1,Handloom Saree,2368.42,,0.00,5871234560011
+#1011,meera@example.com,,,,,,,,,,,2026-11-11 09:15:00 +0530,1,Saree Blouse - M,1000.00,,,
+#1012,john@example.com,paid,2026-11-19 22:40:00 +0530,unfulfilled,INR,1199.00,99.00,215.82,1513.82,AFF10,119.90,2026-11-19 22:40:00 +0530,1,Ankle Socks (3 pack),1318.90,,0.00,5871234560012
+#1013,fatima@example.com,paid,2026-11-12 15:20:00 +0530,fulfilled,INR,2599.00,0.00,467.82,3066.82,,0.00,2026-11-12 15:20:00 +0530,1,Rain Jacket - L,2599.00,,0.00,5871234560013
+#1014,dev@example.com,paid,2026-11-13 11:00:00 +0530,fulfilled,INR,899.00,99.00,161.82,1159.82,,0.00,2026-11-13 11:00:00 +0530,1,Cap,899.00,,0.00,5871234560014
+#1015,irfan@example.com,paid,2026-11-14 17:30:00 +0530,fulfilled,INR,4499.00,0.00,809.82,5308.82,CREATOR5,236.79,2026-11-14 17:30:00 +0530,1,Trekking Shoes - 9,4735.79,,0.00,5871234560015

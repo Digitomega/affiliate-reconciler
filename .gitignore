@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+reconciliation_report.csv
+_to_delete/
+live_report.csv
