@@ -13,7 +13,7 @@ from urllib.parse import parse_qs, urlparse
 API_VERSION = "2026-07"
 
 # Query parameters that affiliate networks put on landing URLs.
-CLICK_PARAMS = ("admitad_uid", "awc", "im_ref", "irclickid", "cjevent", "ranSiteID", "clickid", "click_id")
+CLICK_PARAMS = ("aff_click_id", "awc", "im_ref", "irclickid", "cjevent", "ranSiteID", "clickid", "click_id")
 
 ORDERS_QUERY = """
 query($cursor: String, $q: String) {

@@ -62,7 +62,7 @@ The network order ID can be the order name (`#1001` or `1001`) or the long Shopi
 The API mode also finds missing conversions for **link-based** affiliate orders, not only promo-code orders.
 
 ```
-python reconcile.py --from-shopify network.csv --params admitad_uid --since 2026-11-01
+python reconcile.py --from-shopify network.csv --params awc --since 2026-11-01
 ```
 
 Setup:
@@ -76,7 +76,7 @@ Setup:
    ```
 
 How the tool finds the affiliate click for each order:
-1. **Cart attributes** (most reliable): `_click_id` / `_click_param`, or a raw attribute such as `admitad_uid`.
+1. **Cart attributes** (most reliable): `_click_id` / `_click_param`, or a raw attribute such as `awc`.
 2. **Visit URLs** from Shopify's customer journey (fallback).
 
 Why cart attributes come first: in our tests, Shopify's visit data often lost the click ID.

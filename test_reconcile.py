@@ -61,7 +61,7 @@ class ClickDetection(unittest.TestCase):
     def test_cart_attribute_wins(self):
         import shopify_api as s
         attrs = [{"key": "_click_param", "value": "awc"}, {"key": "_click_id", "value": "abc"}]
-        self.assertEqual(s.find_click(attrs, ["https://x.com/?admitad_uid=zzz"]), ("awc", "abc", "cart"))
+        self.assertEqual(s.find_click(attrs, ["https://x.com/?aff_click_id=zzz"]), ("awc", "abc", "cart"))
 
     def test_visit_url_fallback(self):
         import shopify_api as s
@@ -72,12 +72,12 @@ class ClickDetection(unittest.TestCase):
         base = {"alt_id": "", "date": None, "currency": "INR", "financial_status": "paid",
                 "cancelled": False, "discount_code": "", "expected": 100.0}
         orders = {
-            "1": dict(base, id="1", click_param="admitad_uid", click_id="a1", click_source="cart"),
+            "1": dict(base, id="1", click_param="aff_click_id", click_id="a1", click_source="cart"),
             "2": dict(base, id="2", click_param="awc", click_id="w1", click_source="cart"),
         }
         conv = [{"id": "999", "date": None, "amount": 1.0, "currency": "INR", "status": "declined",
                  "raw_status": "declined", "commission": 0.0}]
-        found = {i["order_id"] for i in r.reconcile(orders, conv, click_params=["admitad_uid"])
+        found = {i["order_id"] for i in r.reconcile(orders, conv, click_params=["aff_click_id"])
                  if i["issue"] == "MISSING_IN_NETWORK"}
         self.assertEqual(found, {"1"})  # the awc order belongs to another network
 

@@ -246,7 +246,7 @@ def main(argv=None):
                    help="Read orders from the Shopify Admin API (settings in .env) instead of a CSV")
     p.add_argument("--since", help="With --from-shopify: only orders created on or after this date (YYYY-MM-DD)")
     p.add_argument("--params", default="",
-                   help="Click parameters of this network, e.g. admitad_uid. Orders with other networks' clicks are ignored")
+                   help="Click parameters of this network, e.g. awc. Orders with other networks' clicks are ignored")
     p.add_argument("--map", help="JSON file that maps network CSV columns (see samples/mapping.example.json)")
     p.add_argument("--basis", choices=["total", "subtotal"], default="subtotal",
                    help="Shopify amount the network should receive (default: subtotal)")
